@@ -1,0 +1,6 @@
+{
+  "name": "Huế Di Sản — Khám Phá Du Lịch & Ẩm Thực Cố Đô",
+  "description": "Trang web tương tác khám phá du lịch và ẩm thực tỉnh Thừa Thiên Huế dành cho học sinh và du khách, tích hợp mô hình 3D 360 độ, góc ẩm thực và trò chơi Thử tài Thổ địa.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
